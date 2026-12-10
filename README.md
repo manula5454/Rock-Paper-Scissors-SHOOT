@@ -29,26 +29,24 @@ This robot is a mechanical hand that will always beat you at rock paper scissors
 ## Roadblocks
 
 
-## Code - Arduino IDE
+## CAD design: 
 
+[https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/a084fd6a08e195f4cfd3b30dc666717a9492ca7c/Images/finger.webp](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/a084fd6a08e195f4cfd3b30dc666717a9492ca7c/Images/finger.webp)
+
+I built the joints for the finger so that an elastic cord returns to a "straight position" and the fishing line pulled by the servos.
+
+Pinkie and ring finger -> Servo 1
+Index finger and pointer finger -> Servo 2 
+thumb -> Servo 3
 
 ## Hardware 
 
 Parts List: 
 
 * ESP32
-* DHT11 Module
-* Big sound sensor module
-* Rotary encoder module w/ switch
-* LDR
-* LED
-* DC motor
-* 10uF Capacitor (connect to power rail)
-* Resistors
-* Active Buzzer (can be module)
-* Pushbutton
+* 3 x Servo Motors 
+* FS90MG 2.2kg Metal Gear Micro Servo
+* 3D printing 
+* Fishing line
+* Elastic cord of some type 
 
-
-A **baseline** exists for each graph to help understand what your environment should be, can be changed in code.
-
-**IMPORTANT: As the webpage is local only it can store data continously BUT if the site is refreshed it will disconnect from device and thus not continue reading data untilit is manually connected again (but still keep the data collected so far)**
