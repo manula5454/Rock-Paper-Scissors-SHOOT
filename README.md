@@ -26,7 +26,6 @@ This robot is a mechanical hand that will always beat you at rock paper scissors
 
 ![CAD design]()
 
-## Roadblocks
 
 
 ## CAD design: 
@@ -46,7 +45,7 @@ Parts List:
 * ESP32
 * 3 x Servo Motors 
 * FS90MG 2.2kg Metal Gear Micro Servo
-* 3D printing 
+* 3D printed parts 
 * Fishing line
 * Elastic cord of some type 
 
