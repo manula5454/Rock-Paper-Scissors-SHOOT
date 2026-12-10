@@ -23,11 +23,11 @@
 
 **15h**
 
-To begin my project I had to design my robotic hand on Fusion 360. I began by trying to fit my parts into the tier 1 budget of Half Life, I achieved this by buying 3 servo motors instead of 5 which would each respectively control, pinkie and index, middle and ring and thumb. The servo motors would pull on string or fishing line and an elastic cord or similar would return the finger straightened.
+To begin my project I had to design my robotic hand on Fusion 360. I began by trying to fit my parts into the tier 1 budget of Half Life, I achieved this by buying 3 servo motors instead of 5 which would each respectively control, pinkie and index, middle and ring and thumb. The servo motors would pull on string or fishing line and an elastic cord or similar would return the finger straightened. 
 
-I took inspiration from [Shapekit](https://shapekit.cc/robot-hand?utm_source=chatgpt.com) to design my robotic hand. I built each finger myself by extruding a sketch and adding a joint to each. I reused some of the Index parts like the middle and end for other fingers as well. I made the thumb and pinkie separately as they are noticeable different in real life compared to the index, middle and ring finger.
+I took inspiration from [Shapekit](https://shapekit.cc/robot-hand?utm_source=chatgpt.com) to design my robotic hand. I built each finger myself by extruding a sketch and adding a joint to each. I reused some of the Index parts like the middle and end for other fingers as well. I made the thumb and pinkie separately as they are noticeable different in real life compared to the index, middle and ring finger. 
 
-I made many test assemblies of fingers and hands to see what worked and what didn't, The hardest part was dealing with  so many parts and not getting lost in which part goes where and how to join them. It took me an extra hour to get the palm to what I wanted. (**This accounts for one of my extra hours as I paused the lapse on accident!** ) Joinery was extremely difficult, I first began by simply using constraints for the finger joints but that made moving the finger joints unpredictable and difficult. I spent some time researching how to efficiently animate the joints and resolved that I would have to start my assembly again from scratch. Starting from scratch, I used the revolve function and limited each joint to 90 degrees to match real life movement.
+I made many test assemblies of fingers and hands to see what worked and what didn't, The hardest part was dealing with  so many parts and not getting lost in which part goes where and how to join them. It took me an extra hour to get the palm to what I wanted. (**This accounts for one of my extra hours as I paused the lapse on accident!** ) Joinery was extremely difficult, I first began by simply using constraints for the finger joints but that made moving the finger joints unpredictable and difficult. I spent some time researching how to efficiently animate the joints and resolved that I would have to start my assembly again from scratch. Starting from scratch, I used the revolve function and limited each joint to 90 degrees to match real life movement. 
 
 ![Screenshot 2026-11-08 143637](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/c1faa6f5aa193d234da68fb38f3293624d708176042425dcf7d6213f4807f647.png)
 
@@ -50,14 +50,14 @@ Finally, I attempted to start coding my ESP32 camera module and for some reason 
 
 **2h**
 
-After uploading my first sketch to my ESP32 It wasn't clear which pins were where so I spent half an hour online looking for the exact module and sketch out the pins such as
+After uploading my first sketch to my ESP32 It wasn't clear which pins were where so I spent half an hour online looking for the exact module and sketch out the pins such as 
 
 ```
        #define Y3_GPIO_NUM 5
-       #define Y2_GPIO_NUM 4
+       #define Y2_GPIO_NUM 4 
 ```
 
-I found the board to be an ESP32 Wrover 3.0 and the connections were clear to understand.
+I found the board to be an ESP32 Wrover 3.0 and the connections were clear to understand. 
 
 ![Screenshot 2026-11-09 035404_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/b75310fe67b406a4c5437b6c6e1872c150283367258200bd2fa3576ff4aa8cab.png)
 
