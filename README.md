@@ -42,10 +42,40 @@ thumb -> Servo 3
 
 Parts List: 
 
-* ESP32
+* ESP32 + Camera Module 
 * 3 x Servo Motors 
 * FS90MG 2.2kg Metal Gear Micro Servo
 * 3D printed parts 
 * Fishing line
-* Elastic cord of some type 
+* Elastic cord of some type
+
+## PINOUT/ Connections
+
+These pinout connections consider my current [ESP32 Wrover module](https://www.amazon.com.au/Freenove-ESP32-S3-WROOM-Included-Compatible-Wireless/dp/B0BMQB2MG1/ref=sr_1_12?crid=34TY4RXM8R773&dib=eyJ2IjoiMSJ9.AVL7bsUa05bWuBYF0-owvGamvN8o0O1toghRsxPQ8WuaGjAMEam06bXSf3gKmEqeMlxXp6M3dvFkFHhN4fDSSVKN12irkQWwqcGRb7qCGNZ_dBBhMK0aUEaZu3teMMVy75o5FtK5bzzO5tywqttodzllpiyb9NEq-3digfwqUX5opbs0YuAhOJnp1r9e30rJjPrZaehmaqlqw32zsBZxkR7mxD-pb7gr1-tUtwZFd8BLY3jG-J5M-DNtawhiVNAk6-ZqKt3Sm9FD-yG4qzz7euU8W7MF7RuhCiAEb1DwRck.07YVfl3UmCyoEpuMzG0VcOnwavHtHZkMQ6XPwOVmZQU&dib_tag=se&keywords=esp32+kit+with+camera&qid=1797049345&s=electronics&sprefix=esp32+kit+with+came%2Celectronics%2C249&sr=1-12)
+
+[ESP32 Pinout](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/366dc4044ccd382981ab352132ce2f141b1e50af/Images/ESP32_Pinout_V3.0.png)
+
+*Due to the ESP32 camera, many pins will be reserved for the camera and not available*
+
+###Connections to ESP32
+
+| Part | Pin | Notes |
+|---|---|---|
+| Servo A | GPIO 13 | Pinky + Ring Finger |
+| Servo B | GPIO 14 | Index + Middle|
+| Servo C | GPIO 32 | Thumb |
+
+Red and Brown wires are connected to 3.3V+ and GND respectively
+
+### Camera
+
+| Signal | Pin|
+|---|---|
+|XCLK | 21 |
+ SIOD (SDA) | 26 |
+| SIOC (SCL) | 27 |
+| VSYNC | 25 |
+| HREF | 23 |
+| PCLK | 22 |
+| Data D0 to D7 | 4, 5, 18, 19, 36, 39, 34, 35 |
 
