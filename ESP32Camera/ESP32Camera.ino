@@ -3,7 +3,7 @@
 #include <WiFi.h>
 
 const char* ssid = "සුළඟ වගේ";
-const char* password = "diL22731";
+const char* password = "***********";
 
   WiFiServer streamServer (81);
 
