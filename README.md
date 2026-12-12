@@ -53,7 +53,7 @@ Parts List:
 
 These pinout connections consider my current [ESP32 Wrover module](https://www.amazon.com.au/Freenove-ESP32-S3-WROOM-Included-Compatible-Wireless/dp/B0BMQB2MG1/ref=sr_1_12?crid=34TY4RXM8R773&dib=eyJ2IjoiMSJ9.AVL7bsUa05bWuBYF0-owvGamvN8o0O1toghRsxPQ8WuaGjAMEam06bXSf3gKmEqeMlxXp6M3dvFkFHhN4fDSSVKN12irkQWwqcGRb7qCGNZ_dBBhMK0aUEaZu3teMMVy75o5FtK5bzzO5tywqttodzllpiyb9NEq-3digfwqUX5opbs0YuAhOJnp1r9e30rJjPrZaehmaqlqw32zsBZxkR7mxD-pb7gr1-tUtwZFd8BLY3jG-J5M-DNtawhiVNAk6-ZqKt3Sm9FD-yG4qzz7euU8W7MF7RuhCiAEb1DwRck.07YVfl3UmCyoEpuMzG0VcOnwavHtHZkMQ6XPwOVmZQU&dib_tag=se&keywords=esp32+kit+with+camera&qid=1797049345&s=electronics&sprefix=esp32+kit+with+came%2Celectronics%2C249&sr=1-12)
 
-[ESP32 Pinout](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/366dc4044ccd382981ab352132ce2f141b1e50af/Images/ESP32_Pinout_V3.0.png)
+![ESP32 Pinout](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/366dc4044ccd382981ab352132ce2f141b1e50af/Images/ESP32_Pinout_V3.0.png)
 
 *Due to the ESP32 camera, many pins will be reserved for the camera and not available*
 
