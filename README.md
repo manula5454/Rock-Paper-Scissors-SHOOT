@@ -13,7 +13,7 @@ This robot is a mechanical hand that will always beat you at rock paper scissors
 
 
 ## Using this repo:
-* [Fusion](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/tree/6e1a7f86b2e76a45274453a19c6f8a6324b14317/Fusion) is the final assembly of the robotic hand and can be edited. 
+* [CAD-RobotHand](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/tree/6adb9d5e8c5d56408a8c88905f902b9ba4b5770f/CAD-RobotHand) is the final assembly of the robotic hand and can be edited. 
 * [ESP32Camera](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/tree/6e1a7f86b2e76a45274453a19c6f8a6324b14317/ESP32Camera) is where the code for the camera currently sits (beware of pins on specific EPS32 Camera boards and be aware this code will continue to change once I have physical parts and begin building).
 * [GuestureRecog](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/tree/6e1a7f86b2e76a45274453a19c6f8a6324b14317/GuestureRecog) is the current python code that aims to detect if a human puts up rock paper or scissors. 
 * [RoboticHand_ARDUINO](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/tree/6e1a7f86b2e76a45274453a19c6f8a6324b14317/RoboticHand_ARDUINO) is the code for the servo motors. 
