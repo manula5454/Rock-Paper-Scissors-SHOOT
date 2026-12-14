@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 1 | 18h | 3 |
+| Week 5 | Tier 1 | 19.92h | 3 |
 
 ## Contents
 
@@ -72,7 +72,7 @@ Finally I spent an hour debugging the gesture control, in this I used python and
 
 ### 2026-12-11: Refined CAD work: Couldn't lapse due to school WIFI
 
-**1h**
+**2.92h**
 
 Refined CAD work: Couldn't lapse due to school WIFI
 
@@ -84,3 +84,7 @@ I realised I didn't actually create any path for a fishing line or rope to actua
 I attempted to make the box holding the servos and ESP32 more natural and placed each servo in. I also added a compartment for the esp32 to fit into. However, I'd probably use the hole to send wires through to a separate esp32 box.
 
 ![ESP32Box](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/3091889af24bd2ae1de1bf626e3113dcb88f516273542751c08fc7e33f30c18a.png)
+
+[Timelapse](https://lookout.hackclub.com/api/media/48e5743d-88ca-4a9e-a797-9fb90f2d1f01/video.mp4)
+
+[Timelapse](https://lookout.hackclub.com/api/media/66d060a3-9fdd-4773-a383-0caef5b6755a/video.mp4)
