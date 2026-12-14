@@ -24,13 +24,12 @@ This robot is a mechanical hand that will always beat you at rock paper scissors
 (Note: there are 3 servo motors used to make the project cheaper, instead of activating each finger with their own servo motor, 2 servos activate two fingers each, the left over servo controls the thumb.)
 3. I started off the camera module on the ESP32 and utilised a python library `import mediapipe` which recognises symbols already.
 
-![CAD design]()
 
 
 
 ## CAD design: 
 
-[https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/a084fd6a08e195f4cfd3b30dc666717a9492ca7c/Images/finger.webp](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/a084fd6a08e195f4cfd3b30dc666717a9492ca7c/Images/finger.webp)
+![https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/a084fd6a08e195f4cfd3b30dc666717a9492ca7c/Images/finger.webp](https://github.com/manula5454/Rock-Paper-Scissors-SHOOT/blob/a084fd6a08e195f4cfd3b30dc666717a9492ca7c/Images/finger.webp)
 
 I built the joints for the finger so that an elastic cord returns to a "straight position" and the fishing line pulled by the servos.
 
