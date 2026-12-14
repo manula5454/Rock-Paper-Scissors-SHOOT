@@ -38,6 +38,8 @@ Pinkie and ring finger -> Servo 1
 Index finger and pointer finger -> Servo 2 
 thumb -> Servo 3
 
+I'll be connecting the joints with toothpicks
+
 ## Hardware 
 
 Parts List: 
