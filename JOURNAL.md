@@ -49,7 +49,8 @@ I attempted to start coding my ESP32 camera module and for some reason my hack t
 - I defined the pin connections for a general camera module.
 - Included libraries
 - created a web server the ESP32 camera would display to
-`` ` 
+
+```
 WiFiServer streamServer (81);
 
  void handleStream(WiFiClient client){
@@ -74,7 +75,10 @@ WiFiServer streamServer (81);
     "Content-Type: multipart/x-mixed-replace; boundary=frame\r\n"
     "Cashe-Control: no-cache\r\n"
     "Connection: close\r\n\r\n"
-  ); ```
+  );
+```
+
+
 - Worked with code for the ESP32's WIFI capabilities and used HTTP to see camera data.
 
 ![Screenshot 2026-11-08 210005](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/8f0c064d6a7c2e82422dca104329f8ed3b3e53ef096c81efa09dbca88f7ec7ba.png)
