@@ -137,10 +137,12 @@ I forgot to create a path for a fishing line or rope to connect each finger (at 
 **AFTER**
 ![Screenshot 2026-12-12 153931_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/812ec30f93fa510625cfeaacee5f7f4ffab8374b6958637f15f256efbf17448f.png)
 
-The path was cut to each finger. 
+I cut the same hole for each finger: 
 ![DistalFInger](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/83d4904aff1e2f80db0d4774c6358df858b415e0b6d04a7c3fabc8f82700f14f.png)
 
-I attempted to make the box holding the servos and ESP32 more natural and placed each servo in. I also added a compartment for the esp32 to fit into. However, I'd probably use the hole to send wires through to a separate esp32 box.
+I attempted to make the box holding the servos and ESP32 more natural and placed each servo in. This took longer than expected because I chose to extrude out the corners of the original box and the extrude the walls of the corners back. 
+
+I also added a compartment for the esp32 to fit into with a public ESP32 Camera module. However, I'd probably use the hole to send wires through to a separate esp32 box.
 
 I refined the box which held the servo motors. I didn't like the bare rectangle design so I cut the edges and implemented more servo motors to have a stronger visual of where each servo motor went and clearance needed. I also cut an opening for the ESP32 with Camera module to poke through OR for the servo motor wires to run through.
 
