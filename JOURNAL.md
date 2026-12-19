@@ -110,14 +110,15 @@ After understanding how the camera module connected to the board I discovered a 
 
 To detect gesture control, I attempted to use python with a library which did a bulk of the gesture detection for me. The syntax of the library was new to me so I spent time searching for existing sketches and working off them. I encountered many errors, I was able to fix most errors including a bulk of indexing errors in python. (1hr)
 
-Index Errors: 
+Index Errors: I haven't used python in a while, and don't know the syntax of these libraries. As a result many statements fell out of their intended loops and were included in other loops instead. This took the bulk of my error fixing. 
 
 ![beb0bfdb-d052-4abf-82f2-5fe375af1f46](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/d5b5619d75e54d867742a85d1127fcaf89f683c52f1f311ad9d0c048d78734e2.png)
 
--Unable to run code problem
+-Unable to run code problem: Haven't used python on this device yet so I spent some time installing python and getting it into my PATH.
 
 ![Unable to run problem](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/12f6ab23c4e05959f58765911d9114a77972a6a5a4b0730b9249a1c0326c7d82.png)
-Library Problems
+Library Problems: Spent a lot of time downloading the right libraries and finding the right folders so each library was included.
+
 ![Screenshot 2026-12-19 161813_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/d2b7da0274f6e99bf764ad694eceb6bcf21f175f538e5e6d3f72a466d07f6fc1.png)
 
 This is what my web image output currently looks like. 
