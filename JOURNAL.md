@@ -48,9 +48,10 @@ Palm when Assembled:
 I attempted to start coding my ESP32 camera module and for some reason my hack time can't identify that one sketch which is where the 2nd comes from. At this point in time I had been looking at example code to see what the syntax is for my camera.
 
  In the hour 
-- I defined the pin connections from an example sketch 
-- Included libraries
-- created a web server the ESP32 camera would display to
+- I defined the pin connections from an example sketch. These define the pins for camera communication for image data, clock signals and configuring the camera. 
+- WIFI and HTTP server are the necessary libraries for the ESP32: "esp_camera.h", <WebServer.h> and <WiFi.h> which creates a WIFI server on port 81 for video streaming.
+- Implemented Client Connection Handling which accepts a client connection and waits for an HTTP request. It will timeout in 3 seconds if no data is being read. 
+- The snippet of code missed by hackatime also includes my initial code which continuously captures JPEG frames and sends the image data to the connected client ( my laptop). 
 
 ```
 WiFiServer streamServer (81);
@@ -79,9 +80,6 @@ WiFiServer streamServer (81);
     "Connection: close\r\n\r\n"
   );
 ```
-
-
-- Worked with code for the ESP32's WIFI capabilities and used HTTP to see camera data.
 
 ![Screenshot 2026-11-08 210005](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/8f0c064d6a7c2e82422dca104329f8ed3b3e53ef096c81efa09dbca88f7ec7ba.png)
 
