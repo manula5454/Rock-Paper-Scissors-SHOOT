@@ -15,7 +15,7 @@
 ## Contents
 
 1. [2026-11-08: To begin my project I had to design my robotic hand on Fusion 360. I began by trying to fit my parts into the tier 1 budget of Half Life, I achieved this by buying 3 servo motors instead of 5 which wo](#2026-11-08-to-begin-my-project-i-had-to-design-my-robotic-ha)
-2. [2026-11-08: After uploading my first sketch to my ESP32 It wasn't clear which pins were where so I spent half an hour online looking for the exact module and sketch out the pins such as](#2026-11-08-after-uploading-my-first-sketch-to-my-esp32-it-wa)
+2. [2026-11-08: After uploading my first sketch to my ESP32 It wasn't clear which pins were used by the camera and needed to define.](#2026-11-08-after-uploading-my-first-sketch-to-my-esp32-it-wa)
 3. [2026-12-11: Refined CAD work: Couldn't lapse due to school WIFI](#2026-12-11-refined-cad-work-couldnt-lapse-due-to-school-wifi)
 
 ## Design
@@ -47,28 +47,38 @@ Finally, I attempted to start coding my ESP32 camera module and for some reason 
 
 [Timelapse](https://lookout.hackclub.com/api/media/3947612d-08a6-4e93-b768-bc66f80fab83/video.mp4)
 
-### 2026-11-08: After uploading my first sketch to my ESP32 It wasn't clear which pins were where so I spent half an hour online looking for the exact module and sketch out the pins such as
+### 2026-11-08: After uploading my first sketch to my ESP32 It wasn't clear which pins were used by the camera and needed to define.
 
 **2h**
 
-After uploading my first sketch to my ESP32 It wasn't clear which pins were where so I spent half an hour online looking for the exact module and sketch out the pins such as 
-
+After uploading my first sketch to my ESP32 It wasn't clear which pins were used by the camera and needed to define. 
+For Example:
 ```
        #define Y3_GPIO_NUM 5
        #define Y2_GPIO_NUM 4 
 ```
 
-I found the board to be an ESP32 Wrover 3.0 and the connections were clear to understand. 
+I found the datasheet for the board which was an ESP32 Wrover 3.0 and updated the pin definitions on my Arduino sketch. (0.5hrs)
 
 ![Screenshot 2026-11-09 035404_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/b75310fe67b406a4c5437b6c6e1872c150283367258200bd2fa3576ff4aa8cab.png)
 
-After understanding how to wire (or not wire) the camera module I then spent the next half an hour dealing with a green tint and display issues to my web server. I fixed the green tint with letting it change aperture by itself and display issues were fixed once I cross referenced my code with others.
+After understanding how the camera module connected to the board I discovered a green tint and display issue on my web server. I fixed the green tint by calling a function which allowed the camera to change aperture automatically. The display issues were fixed once I cross referenced my code with example code for the ESP32 camera modules. (0.5hrs)
 
-Finally I spent an hour debugging the gesture control, in this I used python and an already made gesture control kit to connect to the ESP32. I still couldn't
+To detect gesture control, I attempted to use python with a library which did a bulk of the gesture detection for me. The syntax of the library was new to me so I spent time searching for existing sketches and working off them. I encountered many errors, I was able to fix most errors including a bulk of indexing errors in python. (1hr)
 
+Index Errors: 
+
+![beb0bfdb-d052-4abf-82f2-5fe375af1f46](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/d5b5619d75e54d867742a85d1127fcaf89f683c52f1f311ad9d0c048d78734e2.png)
+
+
+-Unable to run code problem
+
+![Unable to run problem](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/12f6ab23c4e05959f58765911d9114a77972a6a5a4b0730b9249a1c0326c7d82.png)
+Library Problems
+![Screenshot 2026-12-19 161813_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/d2b7da0274f6e99bf764ad694eceb6bcf21f175f538e5e6d3f72a466d07f6fc1.png)
+
+This is what my web image output currently looks like. 
 ![Screenshot 2026-11-09 035713_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/416899534d098750dfe082158d5e55af78edacf3e286c2fbdf5e81542b2bfb68.png)
-
- completely fix it but I got through a lot of indexing errors
 
 ### 2026-12-11: Refined CAD work: Couldn't lapse due to school WIFI
 
