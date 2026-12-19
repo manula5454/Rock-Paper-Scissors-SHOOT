@@ -130,12 +130,12 @@ This is what my web image output currently looks like.
 
 Refined CAD work: ** Couldn't lapse due to school WIFI**
 
-I forgot to create a path for a fishing line or rope to connect each finger (at the top joint). As I had already created the model and rounded the edges I had to section analysis the part and hope I could make a cut through each end. This was done for each top finger joint. 
+I forgot to create a path for a fishing line or rope to connect each finger (at the top joint). As I had already created the model and rounded the edges I had to section analysis the part and hope I could make a cut through each end. This was done for each top finger joint. I plan to run the string through the hole and superglue it to the joint while the elastic band is glued to the other hole. 
 
-**BEFORE**
+**BEFORE** (No hole inside the joint just a small hole cut.)
 ![Screenshot 2026-12-19 165540_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/56a51e8327e84b852ba3e3eb0f90927c9926f07bbc70801b8ed3c4e812cd9db3.png)
 
-**AFTER**
+**AFTER**(Hole spans the whole joint and connects at two ends)
 ![Screenshot 2026-12-12 153931_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/812ec30f93fa510625cfeaacee5f7f4ffab8374b6958637f15f256efbf17448f.png)
 
 I cut the same hole for each finger: 
@@ -147,12 +147,12 @@ I also added a compartment for the esp32 to fit into with a public ESP32 Camera 
 
 I refined the box which held the servo motors. I didn't like the bare rectangle design so I cut the edges and implemented more servo motors to have a stronger visual of where each servo motor went and clearance needed. I also cut an opening for the ESP32 with Camera module to poke through OR for the servo motor wires to run through.
 
-**BEFORE!!!**
+**BEFORE!!!** (only 1 servo shown, no space for cables to pass through, bulkier design bigger than the hand)
 
 ![Screenshot 2026-11-08 205758_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/3cc3452bce3a75fb7c2b34e3b5bc0cff3136f8e3c88c1184ccee648b243633a5.png)
 
  
-**AFTER!!**
+**AFTER!!**(Included all servos and ESP32 for reference, hole for cables or possible the camera, design fits the chamfered vibe of the hand)
 
 ![ESP32Box](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/3091889af24bd2ae1de1bf626e3113dcb88f516273542751c08fc7e33f30c18a.png)
 
