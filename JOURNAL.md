@@ -16,7 +16,7 @@
 
 1. [2026-11-08: **This accounts for one of my extra hours as I paused the lapse on accident!**](#2026-11-08-this-accounts-for-one-of-my-extra-hours-as-i-paus)
 2. [2026-11-08: After uploading my first sketch to my ESP32 It wasn't clear which pins were used by the camera and needed to define.](#2026-11-08-after-uploading-my-first-sketch-to-my-esp32-it-wa)
-3. [2026-12-11: Refined CAD work: Couldn't lapse due to school WIFI](#2026-12-11-refined-cad-work-couldnt-lapse-due-to-school-wifi)
+3. [2026-12-11: Refined CAD work: ** Couldn't lapse due to school WIFI**](#2026-12-11-refined-cad-work-couldnt-lapse-due-to-school-wifi)
 
 ## Design
 
@@ -123,18 +123,33 @@ Library Problems
 This is what my web image output currently looks like. 
 ![Screenshot 2026-11-09 035713_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/416899534d098750dfe082158d5e55af78edacf3e286c2fbdf5e81542b2bfb68.png)
 
-### 2026-12-11: Refined CAD work: Couldn't lapse due to school WIFI
+### 2026-12-11: Refined CAD work: ** Couldn't lapse due to school WIFI**
 
 **2.92h**
 
-Refined CAD work: Couldn't lapse due to school WIFI
+Refined CAD work: ** Couldn't lapse due to school WIFI**
 
-I realised I didn't actually create any path for a fishing line or rope to actually connect onto the distal part of each finger (the very top part). It was difficult to make a path, having to section analysis the part. This was done for each finger. 
+I forgot to create a path for a fishing line or rope to connect each finger (at the top joint). As I had already created the model and rounded the edges I had to section analysis the part and hope I could make a cut through each end. This was done for each top finger joint. 
 
+**BEFORE**
+![Screenshot 2026-12-19 165540_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/56a51e8327e84b852ba3e3eb0f90927c9926f07bbc70801b8ed3c4e812cd9db3.png)
+
+**AFTER**
 ![Screenshot 2026-12-12 153931_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/812ec30f93fa510625cfeaacee5f7f4ffab8374b6958637f15f256efbf17448f.png)
 
+The path was cut to each finger. 
 ![DistalFInger](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/83d4904aff1e2f80db0d4774c6358df858b415e0b6d04a7c3fabc8f82700f14f.png)
+
 I attempted to make the box holding the servos and ESP32 more natural and placed each servo in. I also added a compartment for the esp32 to fit into. However, I'd probably use the hole to send wires through to a separate esp32 box.
+
+I refined the box which held the servo motors. I didn't like the bare rectangle design so I cut the edges and implemented more servo motors to have a stronger visual of where each servo motor went and clearance needed. I also cut an opening for the ESP32 with Camera module to poke through OR for the servo motor wires to run through.
+
+**BEFORE!!!**
+
+![Screenshot 2026-11-08 205758_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/3cc3452bce3a75fb7c2b34e3b5bc0cff3136f8e3c88c1184ccee648b243633a5.png)
+
+ 
+**AFTER!!**
 
 ![ESP32Box](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/3091889af24bd2ae1de1bf626e3113dcb88f516273542751c08fc7e33f30c18a.png)
 
