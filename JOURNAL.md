@@ -114,7 +114,6 @@ Index Errors:
 
 ![beb0bfdb-d052-4abf-82f2-5fe375af1f46](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/d5b5619d75e54d867742a85d1127fcaf89f683c52f1f311ad9d0c048d78734e2.png)
 
-
 -Unable to run code problem
 
 ![Unable to run problem](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/12f6ab23c4e05959f58765911d9114a77972a6a5a4b0730b9249a1c0326c7d82.png)
