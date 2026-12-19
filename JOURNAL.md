@@ -14,28 +14,68 @@
 
 ## Contents
 
-1. [2026-11-08: To begin my project I had to design my robotic hand on Fusion 360. I began by trying to fit my parts into the tier 1 budget of Half Life, I achieved this by buying 3 servo motors instead of 5 which wo](#2026-11-08-to-begin-my-project-i-had-to-design-my-robotic-ha)
+1. [2026-11-08: **This accounts for one of my extra hours as I paused the lapse on accident!**](#2026-11-08-this-accounts-for-one-of-my-extra-hours-as-i-paus)
 2. [2026-11-08: After uploading my first sketch to my ESP32 It wasn't clear which pins were used by the camera and needed to define.](#2026-11-08-after-uploading-my-first-sketch-to-my-esp32-it-wa)
 3. [2026-12-11: Refined CAD work: Couldn't lapse due to school WIFI](#2026-12-11-refined-cad-work-couldnt-lapse-due-to-school-wifi)
 
 ## Design
 
-### 2026-11-08: To begin my project I had to design my robotic hand on Fusion 360. I began by trying to fit my parts into the tier 1 budget of Half Life, I achieved this by buying 3 servo motors instead of 5 which wo
+### 2026-11-08: **This accounts for one of my extra hours as I paused the lapse on accident!**
 
 **15h**
 
-To begin my project I had to design my robotic hand on Fusion 360. I began by trying to fit my parts into the tier 1 budget of Half Life, I achieved this by buying 3 servo motors instead of 5 which would each respectively control, pinkie and index, middle and ring and thumb. The servo motors would pull on string or fishing line and an elastic cord or similar would return the finger straightened. 
+**This accounts for one of my extra hours as I paused the lapse on accident!** 
 
-I took inspiration from [Shapekit](https://shapekit.cc/robot-hand?utm_source=chatgpt.com) to design my robotic hand. I built each finger myself by extruding a sketch and adding a joint to each. I reused some of the Index parts like the middle and end for other fingers as well. I made the thumb and pinkie separately as they are noticeable different in real life compared to the index, middle and ring finger. 
+I forgot to resume my lapse when designing the palm for the robot. It was difficult to create the right basic shape that included the thumb and how each finger would be placed on the thumb. Each time I would extrude my sketch, find an error (e.g. different heights for each finger), and edit sketch again.
 
-I made many test assemblies of fingers and hands to see what worked and what didn't, The hardest part was dealing with  so many parts and not getting lost in which part goes where and how to join them. It took me an extra hour to get the palm to what I wanted. (**This accounts for one of my extra hours as I paused the lapse on accident!** ) Joinery was extremely difficult, I first began by simply using constraints for the finger joints but that made moving the finger joints unpredictable and difficult. I spent some time researching how to efficiently animate the joints and resolved that I would have to start my assembly again from scratch. Starting from scratch, I used the revolve function and limited each joint to 90 degrees to match real life movement. 
+Final original sketch: 
 
+![Handsketch](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/d128d69b6c2bbc5878c4f6de69ff8661ed04b9de99590d74f3e58ccef3c61065.png)
+
+Extruded and chamfered:
+
+![Screenshot 2026-12-19 163518_edited](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/c8aa4214b7dcacabbf04ef9b229f7b98b029b7b39188a10d6f1016d4fb6d996b.png)
+
+Palm when Assembled:
 ![Screenshot 2026-11-08 143637](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/c1faa6f5aa193d234da68fb38f3293624d708176042425dcf7d6213f4807f647.png)
 
-![Screenshot 2026-11-08 143628](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/a2ba1f1d21c742696c98d8d852f8286454abbdf3f13110d1ff0f6a5f5ec5b056.png)
 
-![Screenshot 2026-11-08 205758](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/29575291a8bdcc1fd48efc035e6da94ef4d870ed46ea3da578d18f34c53ce640.png)
-Finally, I attempted to start coding my ESP32 camera module and for some reason my hack time can't identify that one sketch which is where the 2nd **declared hour** comes from.
+
+ **declared hour hackatime did not sync**
+
+I attempted to start coding my ESP32 camera module and for some reason my hack time can't identify that one sketch which is where the 2nd comes from. At this point in time I had been looking at example code to see what the syntax is for my camera.
+
+ In the hour 
+- I defined the pin connections for a general camera module.
+- Included libraries
+- created a web server the ESP32 camera would display to
+`` ` 
+WiFiServer streamServer (81);
+
+ void handleStream(WiFiClient client){
+
+  unsigned long timeout = millis();
+
+  while (client.connected() && !client.available()){
+    if (millis() - timeout > 3000) {
+      client.stop();
+      return;
+    }
+    delay(1);
+  }
+
+  while (client.available()){
+    String line = client.readStringUntil('\n');
+    if (line == "\r") break;
+  }
+
+  client.print(
+    "HTTP/1.1 200 OK\r\n"
+    "Content-Type: multipart/x-mixed-replace; boundary=frame\r\n"
+    "Cashe-Control: no-cache\r\n"
+    "Connection: close\r\n\r\n"
+  ); ```
+- Worked with code for the ESP32's WIFI capabilities and used HTTP to see camera data.
 
 ![Screenshot 2026-11-08 210005](https://halflife.hackclub-assets.com/sessions/eP8CGAI2wXebtYyMKgVtSC7r0m8Quc3O/8f0c064d6a7c2e82422dca104329f8ed3b3e53ef096c81efa09dbca88f7ec7ba.png)
 
