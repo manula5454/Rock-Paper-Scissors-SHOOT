@@ -26,7 +26,9 @@
 
 **This accounts for one of my extra hours as I paused the lapse on accident!** 
 
-I forgot to resume my lapse when designing the palm for the robot. It was difficult to create the right basic shape that included the thumb and how each finger would be placed on the thumb. Each time I would extrude my sketch, find an error (e.g. different heights for each finger), and edit sketch again.
+I forgot to resume my lapse when designing the palm for the robot. It was difficult to create the right basic shape that included the thumb and how each finger would be placed on the thumb. 
+
+To create this, I began with a rectangle, added an extra side for the thumb (the triangle shape on the right). I realised each finger needed to start at a different height and adjusted each finger to lift a couple mm more than the next. I dimensioned each side before extruding. 
 
 Final original sketch: 
 
@@ -46,7 +48,7 @@ Palm when Assembled:
 I attempted to start coding my ESP32 camera module and for some reason my hack time can't identify that one sketch which is where the 2nd comes from. At this point in time I had been looking at example code to see what the syntax is for my camera.
 
  In the hour 
-- I defined the pin connections for a general camera module.
+- I defined the pin connections from an example sketch 
 - Included libraries
 - created a web server the ESP32 camera would display to
 
